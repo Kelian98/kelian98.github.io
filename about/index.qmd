@@ -1,0 +1,41 @@
+---
+title: Personal
+page-layout: full
+---
+
+---
+title: Personal
+page-layout: full
+---
+
+Outside academia, I enjoy endurance and racket sports. I regularly go running, cycling, and hiking, and Tucson's beautiful surroundings offer plenty of opportunities to enjoy the outdoors.
+
+I took up running more seriously in 2024 and have since completed two marathons and several half-marathons. In 2026, I completed the SAR Gabe Zimmerman Triple Crown, a local race series comprising a 5K (Meet Me Downtown – 30 May 2026, 20:04), a 10K (TMC Tucson 10K – 13 September 2026, 43:30), and a half-marathon (TMC A-Mountain Half-Marathon – 1:39:00). I capped off the year by running the Garmin Marathon on 8 November 2026, finishing in 3:43:00. Most importantly, I managed to complete all these races injury-free!
+
+Road cycling is another passion of mine. My first proper climb was the famous Mont Ventoux, which I tackled with my dad during the summer holidays in 2017. Since then, I have enjoyed exploring new roads and climbs, particularly in Alsace, the region I come from, and in the French Alps, where I get to ride when visiting my godfather.
+
+Another long-standing passion of mine is nightscape photography and astrophotography. My interest in astronomy started at the age of 13, when my parents gave me a 70 mm refractor telescope for Christmas. Since then, I have continued exploring the night sky, eventually combining my interest in astronomy with photography. All the photographs are taken with my own equipment and processed by myself. You can find my work on my [Flickr page](https://flickr.com/photos/143986647@N04).
+
+I also enjoy travelling, particularly exploring the natural landscapes of the American Southwest. So far, I have visited around a dozen U.S. National Parks and National Forests, and I look forward to discovering many more.
+
+
+::: {layout-ncol=4}
+![](../assets/run_2.jpg){fig-alt="Running"}
+
+![](../assets/mw.jpg){fig-alt="Milky Way"}
+
+![](../assets/hike_1.jpg){fig-alt="Hiking"}
+
+![](../assets/tucson.jpg){fig-alt="Tucson"}
+:::
+
+
+::: {layout-ncol=4}
+![](../assets/astr_2.jpg){fig-alt="Orion Nebula"}
+
+![](../assets/run_1.png){fig-alt="Running"}
+
+![](../assets/horseshoe.jpg){fig-alt="Horseshoe Bend"}
+
+![](../assets/bike_1.jpg){fig-alt="Road Cycling"}
+:::

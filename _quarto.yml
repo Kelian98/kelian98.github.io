@@ -32,7 +32,8 @@ website:
         href: talks
       - text: "CV"
         href: cv
-
+      - text: "Personal"
+        href: about
 format:
   html:
     theme: [Flatly]

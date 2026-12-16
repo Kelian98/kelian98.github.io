@@ -10,12 +10,13 @@ about:
     - text: Email
       icon: envelope
       url: "mailto:kelian.sommer@lupm.in2p3.fr"
-    - text: ORCiD {{< iconify simple-icons:orcid >}}
+    - text: LinkedIn
+      icon: linkedin
+      url: "https://www.linkedin.com/in/kélian-sommer-76143a454"
+    - text:  ORCiD
       icon: orcid
       url: "https://orcid.org/0009-0007-5504-5838"
-    - text: Telegram {{< iconify simple-icons:telegram >}}
-      icon: orcid
-      url: "https://t.me/Kelian98"
+    
 comments: false
 format:
   html:
@@ -32,7 +33,7 @@ I completed my **PhD in astrophysics at the Laboratoire Univers et Particules de
 
 Before my PhD, I graduated from a **Master’s degree in Aerospace Engineering** at **ESTACA Paris-Saclay** in 2021.
 
-My current research focuses primarily on the development, optimization, and testing of **next-generation photon-counting UV optimized Skipper CCD detectors**.
+My current research focuses primarily on the development, optimization, and testing of **next-generation photon-counting UV optimized Skipper CCD detectors**. I am also involved in the **NASA's Astrophysics Pioneers** program mission **PUFFINS**, a 25 cm space telescope that will advance our understanding of the characteristics and dynamics of interstellar dust grains, how they interact with their environment, and probe magnetic fields. 
 
 <p></p>
 
